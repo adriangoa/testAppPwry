@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-test('dragAndDropTest', async ({ page }) => {
+test('dragAndDropTest @CICD', async ({ page }) => {
   await page.goto('https://www.globalsqa.com/demo-site/draganddrop');
   const iframe = page.frameLocator('[rel-title="Photo Manager"] iframe');
 
