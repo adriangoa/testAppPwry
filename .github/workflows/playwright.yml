@@ -18,6 +18,8 @@ jobs:
       - name: Install Playwright Browsers
         run: npx playwright install --with-deps
       - name: Run Playwright tests
+        env:
+          ARGOS_TOKEN: ${{ secrets.ARGOS_TOKEN }}
         run: npm run cicdtest
       - uses: actions/upload-artifact@v5
         if: ${{ !cancelled() }}
